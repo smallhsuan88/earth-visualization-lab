@@ -1,0 +1,14 @@
+{
+  "name": "cece76db53c3d6c1",
+  "main": "cece76db53c3d6c1@397.js",
+  "version": "397.0.0",
+  "homepage": "https://observablehq.com/d/cece76db53c3d6c1",
+  "author": {
+    "name": "pratice",
+    "url": "https://observablehq.com/@pratice"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
