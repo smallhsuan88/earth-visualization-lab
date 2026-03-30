@@ -115,8 +115,8 @@ function _12(md){return(
 md`## Dimensions`
 )}
 
-function _size(width){return(
-Math.min(600, width)
+function _size(){return(
+  Math.min(600, window.innerWidth || 800)
 )}
 
 function _14(md){return(
@@ -220,7 +220,7 @@ export default function define(runtime, observer) {
   main.variable(observer("world")).define("world", ["d3"], _world);
   main.variable(observer("graticule")).define("graticule", ["d3"], _graticule);
   main.variable(observer()).define(["md"], _12);
-  main.variable(observer("size")).define("size", ["width"], _size);
+  main.variable(observer("size")).define("size", _size);
   main.variable(observer()).define(["md"], _14);
   main.variable(observer("projection")).define("projection", ["d3","size","longitude","latitude"], _projection);
   main.variable(observer("path")).define("path", ["d3","projection"], _path);
